@@ -991,5 +991,128 @@
       "Sweets"
     ],
     "createdAt": "2026-12-06T05:17:03.793Z"
+  },
+  {
+    "id": "shop_fox_tent",
+    "title": "Fox Tent",
+    "category": "fantasy",
+    "difficulty": "hard",
+    "image": "/images/shop_fox_tent.png",
+    "artworkUrl": "/artworks/shop_fox_tent.json",
+    "width": 116,
+    "height": 93,
+    "colorsCount": 24,
+    "totalPixels": 10788,
+    "tags": [
+      "Fox",
+      "Tent",
+      "Camping",
+      "Mushroom",
+      "Lights",
+      "Fantasy"
+    ],
+    "createdAt": "2026-12-26T21:50:00.000Z"
+  },
+  {
+    "id": "shop_garden_dinner",
+    "title": "Garden Dinner",
+    "category": "fantasy",
+    "difficulty": "hard",
+    "image": "/images/shop_garden_dinner.png",
+    "artworkUrl": "/artworks/shop_garden_dinner.json",
+    "width": 104,
+    "height": 104,
+    "colorsCount": 18,
+    "totalPixels": 10816,
+    "tags": [
+      "Garden",
+      "Dinner",
+      "Party",
+      "Candles",
+      "Lights",
+      "Fantasy"
+    ],
+    "createdAt": "2026-12-26T21:50:01.000Z"
+  },
+  {
+    "id": "shop_fairy_cake",
+    "title": "Fairy Cake",
+    "category": "fantasy",
+    "difficulty": "hard",
+    "image": "/images/shop_fairy_cake.png",
+    "artworkUrl": "/artworks/shop_fairy_cake.json",
+    "width": 88,
+    "height": 90,
+    "colorsCount": 17,
+    "totalPixels": 4818,
+    "tags": [
+      "Cake",
+      "Birthday",
+      "Strawberry",
+      "Candles",
+      "Lights",
+      "Fantasy"
+    ],
+    "createdAt": "2026-12-26T21:50:02.000Z"
+  },
+  {
+    "id": "shop_moon_moth",
+    "title": "Moon Moth",
+    "category": "fantasy",
+    "difficulty": "hard",
+    "image": "/images/shop_moon_moth.png",
+    "artworkUrl": "/artworks/shop_moon_moth.json",
+    "width": 100,
+    "height": 86,
+    "colorsCount": 11,
+    "totalPixels": 3586,
+    "tags": [
+      "Moth",
+      "Butterfly",
+      "Moon",
+      "Lights",
+      "Fantasy"
+    ],
+    "createdAt": "2026-12-26T21:50:03.000Z"
+  },
+  {
+    "id": "shop_lantern_toad",
+    "title": "Lantern Toad",
+    "category": "fantasy",
+    "difficulty": "hard",
+    "image": "/images/shop_lantern_toad.png",
+    "artworkUrl": "/artworks/shop_lantern_toad.json",
+    "width": 96,
+    "height": 70,
+    "colorsCount": 14,
+    "totalPixels": 4061,
+    "tags": [
+      "Toad",
+      "Frog",
+      "Lantern",
+      "Lights",
+      "Fantasy"
+    ],
+    "createdAt": "2026-12-26T21:50:04.000Z"
+  },
+  {
+    "id": "shop_mushroom_cottage",
+    "title": "Mushroom Cottage",
+    "category": "fantasy",
+    "difficulty": "hard",
+    "image": "/images/shop_mushroom_cottage.png",
+    "artworkUrl": "/artworks/shop_mushroom_cottage.json",
+    "width": 72,
+    "height": 75,
+    "colorsCount": 13,
+    "totalPixels": 3494,
+    "tags": [
+      "Mushroom",
+      "House",
+      "Cottagecore",
+      "Lights",
+      "Fantasy"
+    ],
+    "createdAt": "2026-12-26T21:50:05.000Z"
   }
 ]

@@ -12,6 +12,18 @@
     }
   },
   {
+    "key": "fantasy",
+    "name": "Fantasy",
+    "labels": {
+      "ru": "Волшебство",
+      "en": "Fantasy",
+      "es": "Fantasía",
+      "de": "Fantasy",
+      "fr": "Fantastique",
+      "pt": "Fantasia"
+    }
+  },
+  {
     "key": "memes",
     "name": "Memes",
     "labels": {
