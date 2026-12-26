@@ -1,0 +1,995 @@
+[
+  {
+    "id": "shop_owl",
+    "title": "Owl",
+    "category": "animals",
+    "difficulty": "medium",
+    "image": "/images/shop_owl.png",
+    "artworkUrl": "/artworks/shop_owl.json",
+    "width": 42,
+    "height": 47,
+    "colorsCount": 8,
+    "totalPixels": 1570,
+    "tags": [
+      "Owl",
+      "animals"
+    ],
+    "createdAt": "2026-11-10T01:40:53.778Z"
+  },
+  {
+    "id": "shop_baby_tiger",
+    "title": "Baby Tiger",
+    "category": "animals",
+    "difficulty": "hard",
+    "image": "/images/shop_baby_tiger.png",
+    "artworkUrl": "/artworks/shop_baby_tiger.json",
+    "width": 69,
+    "height": 91,
+    "colorsCount": 5,
+    "totalPixels": 4833,
+    "tags": [
+      "Baby Tiger",
+      "animals"
+    ],
+    "createdAt": "2026-11-10T01:38:32.492Z"
+  },
+  {
+    "id": "shop_berries",
+    "title": "Berries",
+    "category": "food",
+    "difficulty": "hard",
+    "image": "/images/shop_berries.png",
+    "artworkUrl": "/artworks/shop_berries.json",
+    "width": 67,
+    "height": 82,
+    "colorsCount": 10,
+    "totalPixels": 3489,
+    "tags": [
+      "Berries",
+      "еда"
+    ],
+    "createdAt": "2026-11-10T01:34:47.547Z"
+  },
+  {
+    "id": "shop_gary_the_snail",
+    "title": "Gary the Snail",
+    "category": "anime",
+    "difficulty": "easy",
+    "image": "/images/shop_gary_the_snail.png",
+    "artworkUrl": "/artworks/shop_gary_the_snail.json",
+    "width": 37,
+    "height": 27,
+    "colorsCount": 9,
+    "totalPixels": 741,
+    "tags": [
+      "Gary the Snail",
+      "halloween",
+      "anime"
+    ],
+    "createdAt": "2026-10-29T06:54:43.986Z"
+  },
+  {
+    "id": "shop_kpop_demon_hunters",
+    "title": "KPop Demon Hunters",
+    "category": "anime",
+    "difficulty": "medium",
+    "image": "/images/shop_kpop_demon_hunters.png",
+    "artworkUrl": "/artworks/shop_kpop_demon_hunters.json",
+    "width": 53,
+    "height": 50,
+    "colorsCount": 8,
+    "totalPixels": 2182,
+    "tags": [
+      "KPop Demon Hunters",
+      "halloween",
+      "anime"
+    ],
+    "createdAt": "2026-10-29T06:45:07.996Z"
+  },
+  {
+    "id": "shop_totoro_2",
+    "title": "Totoro #2",
+    "category": "anime",
+    "difficulty": "medium",
+    "image": "/images/shop_totoro_2.png",
+    "artworkUrl": "/artworks/shop_totoro_2.json",
+    "width": 39,
+    "height": 47,
+    "colorsCount": 7,
+    "totalPixels": 1308,
+    "tags": [
+      "Totoro #2",
+      "anime"
+    ],
+    "createdAt": "2026-10-29T05:46:17.489Z"
+  },
+  {
+    "id": "shop_zombie_cactus",
+    "title": "Zombie Cactus",
+    "category": "halloween",
+    "difficulty": "medium",
+    "image": "/images/shop_zombie_cactus.png",
+    "artworkUrl": "/artworks/shop_zombie_cactus.json",
+    "width": 27,
+    "height": 50,
+    "colorsCount": 7,
+    "totalPixels": 1024,
+    "tags": [
+      "Zombie Cactus",
+      "halloween"
+    ],
+    "createdAt": "2026-10-29T05:38:32.855Z"
+  },
+  {
+    "id": "shop_pink_moth",
+    "title": "Pink Moth",
+    "category": "animals",
+    "difficulty": "easy",
+    "image": "/images/shop_pink_moth.png",
+    "artworkUrl": "/artworks/shop_pink_moth.json",
+    "width": 30,
+    "height": 39,
+    "colorsCount": 5,
+    "totalPixels": 674,
+    "tags": [
+      "Pink Moth",
+      "halloween",
+      "animal"
+    ],
+    "createdAt": "2026-10-29T05:36:44.605Z"
+  },
+  {
+    "id": "shop_dragon",
+    "title": "Dragon",
+    "category": "anime",
+    "difficulty": "easy",
+    "image": "/images/shop_dragon.png",
+    "artworkUrl": "/artworks/shop_dragon.json",
+    "width": 24,
+    "height": 27,
+    "colorsCount": 5,
+    "totalPixels": 448,
+    "tags": [
+      "Dragon",
+      "halloween",
+      "anime"
+    ],
+    "createdAt": "2026-10-25T16:26:00.041Z"
+  },
+  {
+    "id": "shop_pokemon_4",
+    "title": "Pokemon #4",
+    "category": "anime",
+    "difficulty": "medium",
+    "image": "/images/shop_pokemon_4.png",
+    "artworkUrl": "/artworks/shop_pokemon_4.json",
+    "width": 63,
+    "height": 54,
+    "colorsCount": 4,
+    "totalPixels": 2099,
+    "tags": [
+      "Pokemon #4",
+      "halloween"
+    ],
+    "createdAt": "2026-10-25T16:22:50.704Z"
+  },
+  {
+    "id": "shop_milk",
+    "title": "Milk",
+    "category": "anime",
+    "difficulty": "easy",
+    "image": "/images/shop_milk.png",
+    "artworkUrl": "/artworks/shop_milk.json",
+    "width": 32,
+    "height": 32,
+    "colorsCount": 5,
+    "totalPixels": 902,
+    "tags": [
+      "Milk"
+    ],
+    "createdAt": "2026-10-25T16:21:59.479Z"
+  },
+  {
+    "id": "shop_pokemon_2",
+    "title": "Pokemon #2",
+    "category": "anime",
+    "difficulty": "easy",
+    "image": "/images/shop_pokemon_2.png",
+    "artworkUrl": "/artworks/shop_pokemon_2.json",
+    "width": 35,
+    "height": 33,
+    "colorsCount": 10,
+    "totalPixels": 846,
+    "tags": [
+      "Pokemon"
+    ],
+    "createdAt": "2026-10-25T16:20:41.565Z"
+  },
+  {
+    "id": "shop_pokemon_3",
+    "title": "Pokemon #3",
+    "category": "anime",
+    "difficulty": "easy",
+    "image": "/images/shop_pokemon_3.png",
+    "artworkUrl": "/artworks/shop_pokemon_3.json",
+    "width": 38,
+    "height": 39,
+    "colorsCount": 12,
+    "totalPixels": 858,
+    "tags": [
+      "Pokemon",
+      "Anime"
+    ],
+    "createdAt": "2026-10-25T16:01:41.263Z"
+  },
+  {
+    "id": "starter_bee",
+    "title": "Bee",
+    "category": "animals",
+    "difficulty": "hard",
+    "image": "/images/starter_bee.png",
+    "artworkUrl": "/artworks/starter_bee.json",
+    "width": 115,
+    "height": 141,
+    "colorsCount": 44,
+    "totalPixels": 11361,
+    "tags": [
+      "Bee",
+      "Honeybee",
+      "Insect",
+      "Nature",
+      "Floral",
+      "Starter"
+    ],
+    "createdAt": "2026-12-06T05:17:03.657Z"
+  },
+  {
+    "id": "shop_cat_pumpkin",
+    "title": "Cat & Pumpkin",
+    "category": "halloween",
+    "difficulty": "medium",
+    "image": "/images/cat_pumpkin.png",
+    "artworkUrl": "/artworks/shop_cat_pumpkin.json",
+    "width": 41,
+    "height": 46,
+    "colorsCount": 10,
+    "totalPixels": 1191,
+    "tags": [
+      "Cat",
+      "Pumpkin",
+      "Halloween",
+      "Spooky",
+      "Autumn",
+      "Cute"
+    ],
+    "createdAt": "2026-12-06T05:17:03.662Z"
+  },
+  {
+    "id": "shop_spooky_cat",
+    "title": "Spooky Halloween Cat",
+    "category": "halloween",
+    "difficulty": "medium",
+    "image": "/images/spooky_cat.png",
+    "artworkUrl": "/artworks/shop_spooky_cat.json",
+    "width": 52,
+    "height": 60,
+    "colorsCount": 8,
+    "totalPixels": 2312,
+    "tags": [
+      "Cat",
+      "Halloween",
+      "Spooky",
+      "Witch Cat",
+      "Black Cat"
+    ],
+    "createdAt": "2026-12-06T05:17:03.666Z"
+  },
+  {
+    "id": "shop_ghost",
+    "title": "Ghost",
+    "category": "halloween",
+    "difficulty": "medium",
+    "image": "/images/ghost.png",
+    "artworkUrl": "/artworks/shop_ghost.json",
+    "width": 49,
+    "height": 47,
+    "colorsCount": 5,
+    "totalPixels": 998,
+    "tags": [
+      "Ghost",
+      "Spooky",
+      "Cute",
+      "Halloween",
+      "Haunted"
+    ],
+    "createdAt": "2026-12-06T05:17:03.672Z"
+  },
+  {
+    "id": "shop_bat",
+    "title": "Bat",
+    "category": "halloween",
+    "difficulty": "easy",
+    "image": "/images/bat.png",
+    "artworkUrl": "/artworks/shop_bat.json",
+    "width": 38,
+    "height": 26,
+    "colorsCount": 5,
+    "totalPixels": 445,
+    "tags": [
+      "Bat",
+      "Wings",
+      "Halloween",
+      "Night",
+      "Spooky"
+    ],
+    "createdAt": "2026-12-06T05:17:03.675Z"
+  },
+  {
+    "id": "shop_poison",
+    "title": "Poison",
+    "category": "halloween",
+    "difficulty": "easy",
+    "image": "/images/poison.png",
+    "artworkUrl": "/artworks/shop_poison.json",
+    "width": 30,
+    "height": 42,
+    "colorsCount": 10,
+    "totalPixels": 820,
+    "tags": [
+      "Poison",
+      "Potion",
+      "Skull",
+      "Halloween",
+      "Magic",
+      "Gothic"
+    ],
+    "createdAt": "2026-12-06T05:17:03.678Z"
+  },
+  {
+    "id": "shop_burning_skeleton",
+    "title": "Burning Skeleton",
+    "category": "halloween",
+    "difficulty": "hard",
+    "image": "/images/burning_skeleton.png",
+    "artworkUrl": "/artworks/shop_burning_skeleton.json",
+    "width": 76,
+    "height": 127,
+    "colorsCount": 33,
+    "totalPixels": 5035,
+    "tags": [
+      "Skeleton",
+      "Fire",
+      "Flames",
+      "Skull",
+      "Halloween",
+      "Gothic"
+    ],
+    "createdAt": "2026-12-06T05:17:03.685Z"
+  },
+  {
+    "id": "shop_magic_frog",
+    "title": "Magic Frog",
+    "category": "halloween",
+    "difficulty": "easy",
+    "image": "/images/magic_frog.png",
+    "artworkUrl": "/artworks/shop_magic_frog.json",
+    "width": 26,
+    "height": 29,
+    "colorsCount": 11,
+    "totalPixels": 432,
+    "tags": [
+      "Frog",
+      "Magic",
+      "Witchcraft",
+      "Halloween",
+      "Fairy Tale"
+    ],
+    "createdAt": "2026-12-06T05:17:03.688Z"
+  },
+  {
+    "id": "shop_skull_ball",
+    "title": "Skull Ball",
+    "category": "halloween",
+    "difficulty": "medium",
+    "image": "/images/skull_ball.png",
+    "artworkUrl": "/artworks/shop_skull_ball.json",
+    "width": 42,
+    "height": 75,
+    "colorsCount": 5,
+    "totalPixels": 1551,
+    "tags": [
+      "Skull",
+      "Ball",
+      "Gothic",
+      "Halloween",
+      "Spooky",
+      "Occult"
+    ],
+    "createdAt": "2026-12-06T05:17:03.692Z"
+  },
+  {
+    "id": "shop_japan_mask",
+    "title": "Japan Mask",
+    "category": "halloween",
+    "difficulty": "medium",
+    "image": "/images/japan_mask.png",
+    "artworkUrl": "/artworks/shop_japan_mask.json",
+    "width": 38,
+    "height": 48,
+    "colorsCount": 6,
+    "totalPixels": 1220,
+    "tags": [
+      "Japan",
+      "Mask",
+      "Kitsune",
+      "Oni",
+      "Halloween",
+      "Folklore"
+    ],
+    "createdAt": "2026-12-06T05:17:03.695Z"
+  },
+  {
+    "id": "shop_ghost_ghibli",
+    "title": "Ghost Ghibli",
+    "category": "halloween",
+    "difficulty": "easy",
+    "image": "/images/ghost_ghibli.png",
+    "artworkUrl": "/artworks/shop_ghost_ghibli.json",
+    "width": 34,
+    "height": 43,
+    "colorsCount": 3,
+    "totalPixels": 935,
+    "tags": [
+      "Ghost",
+      "Ghibli",
+      "Spirited",
+      "Anime",
+      "Halloween",
+      "Cute"
+    ],
+    "createdAt": "2026-12-06T05:17:03.699Z"
+  },
+  {
+    "id": "shop_stay_home",
+    "title": "Stay Home",
+    "category": "halloween",
+    "difficulty": "medium",
+    "image": "/images/stay_home.png",
+    "artworkUrl": "/artworks/shop_stay_home.json",
+    "width": 40,
+    "height": 63,
+    "colorsCount": 3,
+    "totalPixels": 1081,
+    "tags": [
+      "Stay Home",
+      "Haunted House",
+      "Spooky",
+      "Halloween",
+      "Gothic"
+    ],
+    "createdAt": "2026-12-06T05:17:03.702Z"
+  },
+  {
+    "id": "shop_day_of_the_dead_mask",
+    "title": "Day of the Dead Mask",
+    "category": "halloween",
+    "difficulty": "easy",
+    "image": "/images/day_of_the_dead_mask.png",
+    "artworkUrl": "/artworks/shop_day_of_the_dead_mask.json",
+    "width": 41,
+    "height": 56,
+    "colorsCount": 6,
+    "totalPixels": 803,
+    "tags": [
+      "Calavera",
+      "Day of the Dead",
+      "Sugar Skull",
+      "Halloween",
+      "Fiesta"
+    ],
+    "createdAt": "2026-12-06T05:17:03.705Z"
+  },
+  {
+    "id": "shop_cats",
+    "title": "Cats",
+    "category": "animals",
+    "difficulty": "easy",
+    "image": "/images/cats.png",
+    "artworkUrl": "/artworks/shop_cats.json",
+    "width": 33,
+    "height": 33,
+    "colorsCount": 6,
+    "totalPixels": 711,
+    "tags": [
+      "Cats",
+      "Kittens",
+      "Animals",
+      "Pets",
+      "Cute"
+    ],
+    "createdAt": "2026-12-06T05:17:03.714Z"
+  },
+  {
+    "id": "shop_colibri_and_rosas",
+    "title": "Colibrí & Rosas",
+    "category": "animals",
+    "difficulty": "medium",
+    "image": "/images/colibri_and_rosas.png",
+    "artworkUrl": "/artworks/shop_colibri_and_rosas.json",
+    "width": 57,
+    "height": 53,
+    "colorsCount": 11,
+    "totalPixels": 1983,
+    "tags": [
+      "Hummingbird",
+      "Colibri",
+      "Roses",
+      "Flowers",
+      "Birds",
+      "Animals"
+    ],
+    "createdAt": "2026-12-06T05:17:03.718Z"
+  },
+  {
+    "id": "shop_pumpkin",
+    "title": "Pumpkin",
+    "category": "plants",
+    "difficulty": "easy",
+    "image": "/images/pumpkin.png",
+    "artworkUrl": "/artworks/shop_pumpkin.json",
+    "width": 25,
+    "height": 26,
+    "colorsCount": 9,
+    "totalPixels": 463,
+    "tags": [
+      "Pumpkin",
+      "Autumn",
+      "Harvest",
+      "Halloween",
+      "Plants",
+      "Cute"
+    ],
+    "createdAt": "2026-12-06T05:17:03.721Z"
+  },
+  {
+    "id": "shop_totoro",
+    "title": "Totoro",
+    "category": "anime",
+    "difficulty": "easy",
+    "image": "/images/totoro.png",
+    "artworkUrl": "/artworks/shop_totoro.json",
+    "width": 37,
+    "height": 41,
+    "colorsCount": 4,
+    "totalPixels": 794,
+    "tags": [
+      "Totoro",
+      "Ghibli",
+      "Anime",
+      "Creatures",
+      "Forest"
+    ],
+    "createdAt": "2026-12-06T05:17:03.724Z"
+  },
+  {
+    "id": "shop_pikachu",
+    "title": "Pikachu",
+    "category": "anime",
+    "difficulty": "medium",
+    "image": "/images/pikachu.png",
+    "artworkUrl": "/artworks/shop_pikachu.json",
+    "width": 39,
+    "height": 45,
+    "colorsCount": 11,
+    "totalPixels": 1002,
+    "tags": [
+      "Pikachu",
+      "Pokemon",
+      "Games",
+      "Anime",
+      "Cute"
+    ],
+    "createdAt": "2026-12-06T05:17:03.728Z"
+  },
+  {
+    "id": "shop_calcifer",
+    "title": "Calcifer",
+    "category": "anime",
+    "difficulty": "medium",
+    "image": "/images/calcifer.png",
+    "artworkUrl": "/artworks/shop_calcifer.json",
+    "width": 39,
+    "height": 40,
+    "colorsCount": 9,
+    "totalPixels": 977,
+    "tags": [
+      "Calcifer",
+      "Fire Demon",
+      "Ghibli",
+      "Magic",
+      "Anime"
+    ],
+    "createdAt": "2026-12-06T05:17:03.731Z"
+  },
+  {
+    "id": "shop_cult_lamb",
+    "title": "The Lamb (Cult of the Lamb)",
+    "category": "anime",
+    "difficulty": "medium",
+    "image": "/images/cult_lamb.png",
+    "artworkUrl": "/artworks/shop_cult_lamb.json",
+    "width": 46,
+    "height": 57,
+    "colorsCount": 3,
+    "totalPixels": 1496,
+    "tags": [
+      "The Lamb",
+      "Cult of the Lamb",
+      "Games",
+      "Characters"
+    ],
+    "createdAt": "2026-12-06T05:17:03.734Z"
+  },
+  {
+    "id": "shop_meme_cat",
+    "title": "Meme Cat",
+    "category": "memes",
+    "difficulty": "medium",
+    "image": "/images/meme_cat.png",
+    "artworkUrl": "/artworks/shop_meme_cat.json",
+    "width": 36,
+    "height": 35,
+    "colorsCount": 6,
+    "totalPixels": 966,
+    "tags": [
+      "Cat",
+      "Kitty",
+      "Memes",
+      "Animals",
+      "Funny"
+    ],
+    "createdAt": "2026-12-06T05:17:03.737Z"
+  },
+  {
+    "id": "shop_lily",
+    "title": "Purple Lily",
+    "category": "plants",
+    "difficulty": "easy",
+    "image": "/images/lily.png",
+    "artworkUrl": "/artworks/shop_lily.json",
+    "width": 40,
+    "height": 39,
+    "colorsCount": 19,
+    "totalPixels": 889,
+    "tags": [
+      "Lily",
+      "Flowers",
+      "Purple",
+      "Botanical",
+      "Plants"
+    ],
+    "createdAt": "2026-12-06T05:17:03.741Z"
+  },
+  {
+    "id": "shop_sunflower",
+    "title": "Sunny Bloom",
+    "category": "plants",
+    "difficulty": "easy",
+    "image": "/images/sunflower.png",
+    "artworkUrl": "/artworks/shop_sunflower.json",
+    "width": 29,
+    "height": 29,
+    "colorsCount": 5,
+    "totalPixels": 585,
+    "tags": [
+      "Sunflower",
+      "Summer",
+      "Vibrant",
+      "Flowers",
+      "Plants"
+    ],
+    "createdAt": "2026-12-06T05:17:03.744Z"
+  },
+  {
+    "id": "shop_turquoise_flower",
+    "title": "Turquoise Flower",
+    "category": "plants",
+    "difficulty": "easy",
+    "image": "/images/turquoise_flower.png",
+    "artworkUrl": "/artworks/shop_turquoise_flower.json",
+    "width": 33,
+    "height": 33,
+    "colorsCount": 6,
+    "totalPixels": 645,
+    "tags": [
+      "Turquoise",
+      "Flower",
+      "Crystal",
+      "Pattern",
+      "Plants"
+    ],
+    "createdAt": "2026-12-06T05:17:03.747Z"
+  },
+  {
+    "id": "shop_red_rose",
+    "title": "Red Rose",
+    "category": "plants",
+    "difficulty": "easy",
+    "image": "/images/red_rose.png",
+    "artworkUrl": "/artworks/shop_red_rose.json",
+    "width": 20,
+    "height": 28,
+    "colorsCount": 8,
+    "totalPixels": 387,
+    "tags": [
+      "Rose",
+      "Red",
+      "Flowers",
+      "Romance",
+      "Plants"
+    ],
+    "createdAt": "2026-12-06T05:17:03.749Z"
+  },
+  {
+    "id": "shop_ramen_cat",
+    "title": "Ramen Cat",
+    "category": "food",
+    "difficulty": "medium",
+    "image": "/images/ramen_cat.png",
+    "artworkUrl": "/artworks/shop_ramen_cat.json",
+    "width": 57,
+    "height": 59,
+    "colorsCount": 23,
+    "totalPixels": 2352,
+    "tags": [
+      "Cat",
+      "Ramen",
+      "Food",
+      "Anime",
+      "Kawaii",
+      "Cute"
+    ],
+    "createdAt": "2026-12-06T05:17:03.754Z"
+  },
+  {
+    "id": "shop_purple_grapes",
+    "title": "Ripe Purple Grapes",
+    "category": "plants",
+    "difficulty": "easy",
+    "image": "/images/purple_grapes.png",
+    "artworkUrl": "/artworks/shop_purple_grapes.json",
+    "width": 32,
+    "height": 32,
+    "colorsCount": 8,
+    "totalPixels": 715,
+    "tags": [
+      "Grapes",
+      "Fruit",
+      "Berries",
+      "Plants",
+      "Food"
+    ],
+    "createdAt": "2026-12-06T05:17:03.757Z"
+  },
+  {
+    "id": "shop_sunset_cat",
+    "title": "Cat at Sunset Window",
+    "category": "animals",
+    "difficulty": "medium",
+    "image": "/images/sunset_cat.png",
+    "artworkUrl": "/artworks/shop_sunset_cat.json",
+    "width": 39,
+    "height": 45,
+    "colorsCount": 9,
+    "totalPixels": 1755,
+    "tags": [
+      "Cat",
+      "Sunset",
+      "Window",
+      "Scenery",
+      "Animals"
+    ],
+    "createdAt": "2026-12-06T05:17:03.761Z"
+  },
+  {
+    "id": "shop_pop_cat",
+    "title": "Pop Cat",
+    "category": "memes",
+    "difficulty": "easy",
+    "image": "/images/pop_cat.png",
+    "artworkUrl": "/artworks/shop_pop_cat.json",
+    "width": 24,
+    "height": 26,
+    "colorsCount": 9,
+    "totalPixels": 504,
+    "tags": [
+      "Pop Cat",
+      "Meme",
+      "Cat",
+      "Funny",
+      "Memes"
+    ],
+    "createdAt": "2026-12-06T05:17:03.763Z"
+  },
+  {
+    "id": "shop_sleepy_ginger_cat",
+    "title": "Sleepy Ginger Cat",
+    "category": "animals",
+    "difficulty": "easy",
+    "image": "/images/sleepy_ginger_cat.png",
+    "artworkUrl": "/artworks/shop_sleepy_ginger_cat.json",
+    "width": 24,
+    "height": 25,
+    "colorsCount": 4,
+    "totalPixels": 484,
+    "tags": [
+      "Ginger Cat",
+      "Kitten",
+      "Cute",
+      "Animals",
+      "Pets"
+    ],
+    "createdAt": "2026-12-06T05:17:03.766Z"
+  },
+  {
+    "id": "shop_strawberry_donut",
+    "title": "Strawberry Donut",
+    "category": "food",
+    "difficulty": "easy",
+    "image": "/images/strawberry_donut.png",
+    "artworkUrl": "/artworks/shop_strawberry_donut.json",
+    "width": 30,
+    "height": 33,
+    "colorsCount": 8,
+    "totalPixels": 661,
+    "tags": [
+      "Donut",
+      "Sweets",
+      "Bakery",
+      "Food",
+      "Dessert"
+    ],
+    "createdAt": "2026-12-06T05:17:03.769Z"
+  },
+  {
+    "id": "shop_orange_slice",
+    "title": "Juicy Orange Slice",
+    "category": "food",
+    "difficulty": "easy",
+    "image": "/images/orange_slice.png",
+    "artworkUrl": "/artworks/shop_orange_slice.json",
+    "width": 33,
+    "height": 29,
+    "colorsCount": 7,
+    "totalPixels": 532,
+    "tags": [
+      "Orange",
+      "Citrus",
+      "Fruit",
+      "Summer",
+      "Food"
+    ],
+    "createdAt": "2026-12-06T05:17:03.772Z"
+  },
+  {
+    "id": "shop_doge_meme",
+    "title": "Doge Meme",
+    "category": "memes",
+    "difficulty": "medium",
+    "image": "/images/doge_meme.png",
+    "artworkUrl": "/artworks/shop_doge_meme.json",
+    "width": 34,
+    "height": 37,
+    "colorsCount": 7,
+    "totalPixels": 984,
+    "tags": [
+      "Doge",
+      "Shiba Inu",
+      "Meme",
+      "Dog",
+      "Memes"
+    ],
+    "createdAt": "2026-12-06T05:17:03.775Z"
+  },
+  {
+    "id": "shop_kawaii_cherries",
+    "title": "Kawaii Cherries",
+    "category": "food",
+    "difficulty": "easy",
+    "image": "/images/kawaii_cherries.png",
+    "artworkUrl": "/artworks/shop_kawaii_cherries.json",
+    "width": 33,
+    "height": 29,
+    "colorsCount": 6,
+    "totalPixels": 563,
+    "tags": [
+      "Cherries",
+      "Kawaii",
+      "Berries",
+      "Cute",
+      "Food"
+    ],
+    "createdAt": "2026-12-06T05:17:03.778Z"
+  },
+  {
+    "id": "shop_cherries_bow",
+    "title": "Cherries with Ribbon Bow",
+    "category": "plants",
+    "difficulty": "easy",
+    "image": "/images/cherries_bow.png",
+    "artworkUrl": "/artworks/shop_cherries_bow.json",
+    "width": 33,
+    "height": 41,
+    "colorsCount": 5,
+    "totalPixels": 913,
+    "tags": [
+      "Cherries",
+      "Bow",
+      "Coquette",
+      "Berries",
+      "Plants"
+    ],
+    "createdAt": "2026-12-06T05:17:03.782Z"
+  },
+  {
+    "id": "shop_cute_avocado",
+    "title": "Cute Avocado",
+    "category": "food",
+    "difficulty": "easy",
+    "image": "/images/cute_avocado.png",
+    "artworkUrl": "/artworks/shop_cute_avocado.json",
+    "width": 30,
+    "height": 37,
+    "colorsCount": 10,
+    "totalPixels": 851,
+    "tags": [
+      "Avocado",
+      "Kawaii",
+      "Food",
+      "Cute",
+      "Healthy"
+    ],
+    "createdAt": "2026-12-06T05:17:03.785Z"
+  },
+  {
+    "id": "shop_pochita",
+    "title": "Pochita (Chainsaw Man)",
+    "category": "anime",
+    "difficulty": "medium",
+    "image": "/images/pochita.png",
+    "artworkUrl": "/artworks/shop_pochita.json",
+    "width": 49,
+    "height": 53,
+    "colorsCount": 9,
+    "totalPixels": 1516,
+    "tags": [
+      "Pochita",
+      "Chainsaw Man",
+      "Anime",
+      "Manga",
+      "Denji"
+    ],
+    "createdAt": "2026-12-06T05:17:03.790Z"
+  },
+  {
+    "id": "shop_kawaii_strawberry",
+    "title": "Kawaii Strawberry",
+    "category": "food",
+    "difficulty": "easy",
+    "image": "/images/kawaii_strawberry.png",
+    "artworkUrl": "/artworks/shop_kawaii_strawberry.json",
+    "width": 26,
+    "height": 29,
+    "colorsCount": 6,
+    "totalPixels": 542,
+    "tags": [
+      "Strawberry",
+      "Berry",
+      "Kawaii",
+      "Cute",
+      "Food",
+      "Sweets"
+    ],
+    "createdAt": "2026-12-06T05:17:03.793Z"
+  }
+]

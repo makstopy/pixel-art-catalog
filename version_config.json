@@ -1,0 +1,13 @@
+{
+  "latestVersion": "1.0.6",
+  "minRequiredVersion": "1.0.0",
+  "storeUrl": "https://play.google.com/store/apps/details?id=com.pixelit.coloring",
+  "releaseNotes": {
+    "ru": "Новые раскраски и улучшения производительности!",
+    "en": "New pixel art colorings and performance improvements!",
+    "de": "Neue Pixel-Art-Vorlagen und Leistungsverbesserungen!",
+    "es": "¡Nuevos dibujos de pixel art y mejoras de rendimiento!",
+    "fr": "Nouveaux coloriages pixel art et améliorations des performances !",
+    "pt": "Novos desenhos de pixel art e melhorias de desempenho!"
+  }
+}
