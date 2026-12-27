@@ -1,13 +1,13 @@
 {
-  "latestVersion": "1.0.6",
+  "latestVersion": "1.0.7",
   "minRequiredVersion": "1.0.0",
   "storeUrl": "https://play.google.com/store/apps/details?id=com.pixelit.coloring",
   "releaseNotes": {
-    "ru": "Новые раскраски и улучшения производительности!",
-    "en": "New pixel art colorings and performance improvements!",
-    "de": "Neue Pixel-Art-Vorlagen und Leistungsverbesserungen!",
-    "es": "¡Nuevos dibujos de pixel art y mejoras de rendimiento!",
-    "fr": "Nouveaux coloriages pixel art et améliorations des performances !",
-    "pt": "Novos desenhos de pixel art e melhorias de desempenho!"
+    "ru": "Новый магазин бустеров за монеты, эффектный взрыв бомбы с разломами, живой таймлапс со всеми эффектами и новые раскраски!",
+    "en": "New Booster Shop for coins, epic Paint Bomb blast with cracks, live VFX timelapse replay, and new artworks!",
+    "de": "Neuer Booster-Shop für Münzen, epischer Bomben-Effekt mit Rissen, lebendiger Zeitraffer und neue Bilder!",
+    "es": "¡Nueva tienda de potenciadores con monedas, explosión de bomba con grietas, timelapse con efectos y nuevos dibujos!",
+    "fr": "Nouvelle boutique de boosters avec pièces, explosion de bombe avec fissures, timelapse animé et nouveaux dessins !",
+    "pt": "Nova loja de boosters com moedas, explosão épica da bomba com rachaduras, timelapse com efeitos e novos desenhos!"
   }
 }
