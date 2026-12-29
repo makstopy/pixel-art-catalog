@@ -1,13 +1,13 @@
 {
-  "latestVersion": "1.0.7",
+  "latestVersion": "1.0.9",
   "minRequiredVersion": "1.0.0",
   "storeUrl": "https://play.google.com/store/apps/details?id=com.pixelit.coloring",
   "releaseNotes": {
-    "ru": "Новый магазин бустеров за монеты, эффектный взрыв бомбы с разломами, живой таймлапс со всеми эффектами и новые раскраски!",
-    "en": "New Booster Shop for coins, epic Paint Bomb blast with cracks, live VFX timelapse replay, and new artworks!",
-    "de": "Neuer Booster-Shop für Münzen, epischer Bomben-Effekt mit Rissen, lebendiger Zeitraffer und neue Bilder!",
-    "es": "¡Nueva tienda de potenciadores con monedas, explosión de bomba con grietas, timelapse con efectos y nuevos dibujos!",
-    "fr": "Nouvelle boutique de boosters avec pièces, explosion de bombe avec fissures, timelapse animé et nouveaux dessins !",
-    "pt": "Nova loja de boosters com moedas, explosão épica da bomba com rachaduras, timelapse com efeitos e novos desenhos!"
+    "ru": "Улучшенное создание раскрасок из фото с автоопределением пиксельной сетки, сочные эффекты заливки и конфетти, виброотклик, мгновенное сохранение видео и ещё более плавная работа!",
+    "en": "Upgraded Photo to Pixel converter with auto pixel-art grid detection, juicy paint splash & confetti effects, haptic feedback, instant video saving, and smoother performance!",
+    "de": "Verbesserter Foto-zu-Pixel-Konverter mit automatischer Rastererkennung, saftige Farbeffekte & Konfetti, haptisches Feedback, sofortiges Speichern von Videos und flüssigere Leistung!",
+    "es": "Conversor Foto a Píxel mejorado con detección automática de cuadrícula, efectos de pintura y confeti, vibración háptica, guardado instantáneo de video y rendimiento más fluido.",
+    "fr": "Convertisseur Photo en Pixel amélioré avec détection automatique de la grille, effets d'éclaboussures et confettis, retour haptique, sauvegarde vidéo instantanée et performances plus fluides !",
+    "pt": "Conversor Foto para Pixel aprimorado com detecção automática de grade, efeitos de tinta e confete, feedback tátil, salvamento instantâneo de vídeo e desempenho mais fluido!"
   }
 }
