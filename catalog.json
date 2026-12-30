@@ -59,7 +59,7 @@
     "artworkUrl": "/artworks/shop_gary_the_snail.json",
     "width": 37,
     "height": 27,
-    "colorsCount": 9,
+    "colorsCount": 8,
     "totalPixels": 741,
     "tags": [
       "Gary the Snail",
@@ -293,7 +293,7 @@
     "artworkUrl": "/artworks/shop_ghost.json",
     "width": 49,
     "height": 47,
-    "colorsCount": 5,
+    "colorsCount": 4,
     "totalPixels": 998,
     "tags": [
       "Ghost",
@@ -375,7 +375,7 @@
     "artworkUrl": "/artworks/shop_magic_frog.json",
     "width": 26,
     "height": 29,
-    "colorsCount": 11,
+    "colorsCount": 10,
     "totalPixels": 432,
     "tags": [
       "Frog",
@@ -580,7 +580,7 @@
     "artworkUrl": "/artworks/shop_pikachu.json",
     "width": 39,
     "height": 45,
-    "colorsCount": 11,
+    "colorsCount": 10,
     "totalPixels": 1002,
     "tags": [
       "Pikachu",
@@ -600,7 +600,7 @@
     "artworkUrl": "/artworks/shop_calcifer.json",
     "width": 39,
     "height": 40,
-    "colorsCount": 9,
+    "colorsCount": 8,
     "totalPixels": 977,
     "tags": [
       "Calcifer",
@@ -659,7 +659,7 @@
     "artworkUrl": "/artworks/shop_lily.json",
     "width": 40,
     "height": 39,
-    "colorsCount": 19,
+    "colorsCount": 16,
     "totalPixels": 889,
     "tags": [
       "Lily",
@@ -880,7 +880,7 @@
     "artworkUrl": "/artworks/shop_doge_meme.json",
     "width": 34,
     "height": 37,
-    "colorsCount": 7,
+    "colorsCount": 6,
     "totalPixels": 984,
     "tags": [
       "Doge",
@@ -940,7 +940,7 @@
     "artworkUrl": "/artworks/shop_cute_avocado.json",
     "width": 30,
     "height": 37,
-    "colorsCount": 10,
+    "colorsCount": 8,
     "totalPixels": 851,
     "tags": [
       "Avocado",
