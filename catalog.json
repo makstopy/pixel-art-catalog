@@ -1,5 +1,22 @@
 [
   {
+    "id": "shop_kawaii_lemon",
+    "title": "Kawaii Lemon",
+    "category": "food",
+    "difficulty": "medium",
+    "image": "/images/shop_kawaii_lemon.png",
+    "artworkUrl": "/artworks/shop_kawaii_lemon.json",
+    "width": 50,
+    "height": 55,
+    "colorsCount": 9,
+    "totalPixels": 1308,
+    "tags": [
+      "Kawaii Lemon",
+      "food"
+    ],
+    "createdAt": "2026-12-30T23:14:49.888Z"
+  },
+  {
     "id": "shop_owl",
     "title": "Owl",
     "category": "animals",
