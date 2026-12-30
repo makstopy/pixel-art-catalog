@@ -1,13 +1,13 @@
 {
-  "latestVersion": "1.0.9",
+  "latestVersion": "1.0.10",
   "minRequiredVersion": "1.0.0",
   "storeUrl": "https://play.google.com/store/apps/details?id=com.pixelit.coloring",
   "releaseNotes": {
-    "ru": "Улучшенное создание раскрасок из фото с автоопределением пиксельной сетки, сочные эффекты заливки и конфетти, виброотклик, мгновенное сохранение видео и ещё более плавная работа!",
-    "en": "Upgraded Photo to Pixel converter with auto pixel-art grid detection, juicy paint splash & confetti effects, haptic feedback, instant video saving, and smoother performance!",
-    "de": "Verbesserter Foto-zu-Pixel-Konverter mit automatischer Rastererkennung, saftige Farbeffekte & Konfetti, haptisches Feedback, sofortiges Speichern von Videos und flüssigere Leistung!",
-    "es": "Conversor Foto a Píxel mejorado con detección automática de cuadrícula, efectos de pintura y confeti, vibración háptica, guardado instantáneo de video y rendimiento más fluido.",
-    "fr": "Convertisseur Photo en Pixel amélioré avec détection automatique de la grille, effets d'éclaboussures et confettis, retour haptique, sauvegarde vidéo instantanée et performances plus fluides !",
-    "pt": "Conversor Foto para Pixel aprimorado com detecção automática de grade, efeitos de tinta e confete, feedback tátil, salvamento instantâneo de vídeo e desempenho mais fluido!"
+    "ru": "Умный автоподбор палитры из фото без лишних оттенков, обновлённая галерея, новые приятные ASMR-звуки раскрашивания в настройках, боковые залпы конфетти в финале и ещё более плавный старт!",
+    "en": "Smart automatic color palette for Photo to Pixel, refreshed masonry gallery, new relaxing ASMR paint sounds in Settings, side-edge confetti finale, and smoother startup!",
+    "de": "Intelligente automatische Farbpalette für Foto-zu-Pixel, neue Galerie-Ansicht, entspannende ASMR-Malklänge in den Einstellungen, Konfetti-Finale und flüssigerer Start!",
+    "es": "Paleta automática inteligente para Foto a Píxel, galería renovada, nuevos sonidos ASMR relajantes en Ajustes, final con confeti lateral y un inicio más fluido.",
+    "fr": "Palette automatique intelligente pour Photo en Pixel, galerie renouvelée, nouveaux sons ASMR apaisants dans les Réglages, final confettis sur les côtés et démarrage plus fluide !",
+    "pt": "Paleta automática inteligente para Foto em Pixel, galeria renovada, novos sons ASMR relaxantes nas Configurações, final com confetes laterais e início mais fluido!"
   }
 }
