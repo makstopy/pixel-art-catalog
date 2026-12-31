@@ -1,5 +1,22 @@
 [
   {
+    "id": "shop_pink_goat",
+    "title": "Pink Goat",
+    "category": "animals",
+    "difficulty": "hard",
+    "image": "/images/shop_pink_goat.png",
+    "artworkUrl": "/artworks/shop_pink_goat.json",
+    "width": 62,
+    "height": 67,
+    "colorsCount": 7,
+    "totalPixels": 2531,
+    "tags": [
+      "Pink Goat",
+      "animals"
+    ],
+    "createdAt": "2026-12-31T20:51:27.136Z"
+  },
+  {
     "id": "shop_pastel_saturn",
     "title": "Pastel Saturn",
     "category": "space",
