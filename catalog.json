@@ -1,5 +1,22 @@
 [
   {
+    "id": "shop_kawaii_peach",
+    "title": "Kawaii Peach",
+    "category": "food",
+    "difficulty": "medium",
+    "image": "/images/shop_kawaii_peach.png",
+    "artworkUrl": "/artworks/shop_kawaii_peach.json",
+    "width": 35,
+    "height": 42,
+    "colorsCount": 9,
+    "totalPixels": 1061,
+    "tags": [
+      "Kawaii Peach",
+      "food"
+    ],
+    "createdAt": "2026-12-31T00:46:42.085Z"
+  },
+  {
     "id": "shop_kawaii_lemon",
     "title": "Kawaii Lemon",
     "category": "food",
