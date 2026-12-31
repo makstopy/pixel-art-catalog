@@ -1,5 +1,22 @@
 [
   {
+    "id": "shop_kawaii_watermelon",
+    "title": "Kawaii Watermelon",
+    "category": "food",
+    "difficulty": "medium",
+    "image": "/images/shop_kawaii_watermelon.png",
+    "artworkUrl": "/artworks/shop_kawaii_watermelon.json",
+    "width": 43,
+    "height": 42,
+    "colorsCount": 9,
+    "totalPixels": 1090,
+    "tags": [
+      "Kawaii Watermelon",
+      "food"
+    ],
+    "createdAt": "2026-12-31T00:56:10.413Z"
+  },
+  {
     "id": "shop_kawaii_peach",
     "title": "Kawaii Peach",
     "category": "food",
