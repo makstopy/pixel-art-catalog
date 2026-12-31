@@ -1,5 +1,22 @@
 [
   {
+    "id": "shop_pastel_saturn",
+    "title": "Pastel Saturn",
+    "category": "fantasy",
+    "difficulty": "medium",
+    "image": "/images/shop_pastel_saturn.png",
+    "artworkUrl": "/artworks/shop_pastel_saturn.json",
+    "width": 66,
+    "height": 47,
+    "colorsCount": 9,
+    "totalPixels": 1602,
+    "tags": [
+      "Pastel Saturn",
+      "fantasy"
+    ],
+    "createdAt": "2026-12-31T01:10:06.340Z"
+  },
+  {
     "id": "shop_kawaii_watermelon",
     "title": "Kawaii Watermelon",
     "category": "food",
