@@ -64,5 +64,17 @@
       "en": "Halloween",
       "es": "Halloween"
     }
+  },
+  {
+    "key": "space",
+    "name": "Space",
+    "labels": {
+      "ru": "Космос",
+      "en": "Space",
+      "de": "Weltraum",
+      "es": "Espacio",
+      "fr": "Espace",
+      "pt": "Espaço"
+    }
   }
 ]

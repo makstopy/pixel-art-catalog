@@ -2,7 +2,7 @@
   {
     "id": "shop_pastel_saturn",
     "title": "Pastel Saturn",
-    "category": "fantasy",
+    "category": "space",
     "difficulty": "medium",
     "image": "/images/shop_pastel_saturn.png",
     "artworkUrl": "/artworks/shop_pastel_saturn.json",
@@ -12,7 +12,7 @@
     "totalPixels": 1602,
     "tags": [
       "Pastel Saturn",
-      "fantasy"
+      "space"
     ],
     "createdAt": "2026-12-31T01:10:06.340Z"
   },
