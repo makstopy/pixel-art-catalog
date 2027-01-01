@@ -1,13 +1,14 @@
 {
-  "latestVersion": "1.0.10",
+  "latestVersion": "1.0.11",
   "minRequiredVersion": "1.0.0",
   "storeUrl": "https://play.google.com/store/apps/details?id=com.pixelit.coloring",
   "releaseNotes": {
-    "ru": "Умный автоподбор палитры из фото без лишних оттенков, обновлённая галерея, новые приятные ASMR-звуки раскрашивания в настройках, боковые залпы конфетти в финале и ещё более плавный старт!",
-    "en": "Smart automatic color palette for Photo to Pixel, refreshed masonry gallery, new relaxing ASMR paint sounds in Settings, side-edge confetti finale, and smoother startup!",
-    "de": "Intelligente automatische Farbpalette für Foto-zu-Pixel, neue Galerie-Ansicht, entspannende ASMR-Malklänge in den Einstellungen, Konfetti-Finale und flüssigerer Start!",
-    "es": "Paleta automática inteligente para Foto a Píxel, galería renovada, nuevos sonidos ASMR relajantes en Ajustes, final con confeti lateral y un inicio más fluido.",
-    "fr": "Palette automatique intelligente pour Photo en Pixel, galerie renouvelée, nouveaux sons ASMR apaisants dans les Réglages, final confettis sur les côtés et démarrage plus fluide !",
-    "pt": "Paleta automática inteligente para Foto em Pixel, galeria renovada, novos sons ASMR relaxantes nas Configurações, final com confetes laterais e início mais fluido!"
+    "ru": "Добавлен итальянский язык и полные переводы на европейские языки, HD-таймлапс (1080p) для PLUS, локальные цены подписки и улучшения стабильности!",
+    "en": "Added full Italian localization and completed French, Spanish, Portuguese & German translations, HD Timelapse (1080p) for PLUS, localized subscription pricing, and stability improvements!",
+    "it": "Aggiunta la traduzione completa in italiano, Timelapse HD (1080p) per gli utenti PLUS, prezzi localizzati e miglioramenti di stabilità!",
+    "fr": "Traduction complète en français, Timelapse HD (1080p) pour PLUS, tarifs localisés et améliorations de stabilité !",
+    "es": "Traducción completa al español, Timelapse HD (1080p) para PLUS, precios en tu moneda local y mejoras de estabilidad.",
+    "pt": "Tradução completa em português, Timelapse HD (1080p) para PLUS, preços na sua moeda local e melhorias de estabilidade!",
+    "de": "Vollständige deutsche Übersetzung, HD-Zeitraffer (1080p) für PLUS, lokale Abo-Preise und Stabilitätsverbesserungen!"
   }
 }
