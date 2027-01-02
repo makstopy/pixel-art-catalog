@@ -1,14 +1,14 @@
 {
-  "latestVersion": "1.0.11",
+  "latestVersion": "1.0.13",
   "minRequiredVersion": "1.0.0",
   "storeUrl": "https://play.google.com/store/apps/details?id=com.pixelit.coloring",
   "releaseNotes": {
-    "ru": "Добавлен итальянский язык и полные переводы на европейские языки, HD-таймлапс (1080p) для PLUS, локальные цены подписки и улучшения стабильности!",
-    "en": "Added full Italian localization and completed French, Spanish, Portuguese & German translations, HD Timelapse (1080p) for PLUS, localized subscription pricing, and stability improvements!",
-    "it": "Aggiunta la traduzione completa in italiano, Timelapse HD (1080p) per gli utenti PLUS, prezzi localizzati e miglioramenti di stabilità!",
-    "fr": "Traduction complète en français, Timelapse HD (1080p) pour PLUS, tarifs localisés et améliorations de stabilité !",
-    "es": "Traducción completa al español, Timelapse HD (1080p) para PLUS, precios en tu moneda local y mejoras de estabilidad.",
-    "pt": "Tradução completa em português, Timelapse HD (1080p) para PLUS, preços na sua moeda local e melhorias de estabilidade!",
-    "de": "Vollständige deutsche Übersetzung, HD-Zeitraffer (1080p) für PLUS, lokale Abo-Preise und Stabilitätsverbesserungen!"
+    "ru": "✨ Новые магические светящиеся раскраски, обновлённый красивый таймлапс с полной финальной анимацией, Картина недели с крупными наградами и новый фильтр «Магия»!",
+    "en": "✨ New Magic glowing artworks, upgraded coloring timelapse with the full magic finale, Picture of the Week with big rewards, and a new Magic gallery filter!",
+    "it": "✨ Nuovi disegni magici luminosi, timelapse aggiornato con l’animazione finale completa, Immagine della settimana con ricchi premi e nuovo filtro Magia!",
+    "fr": "✨ Nouveaux coloriages magiques lumineux, timelapse amélioré avec l’animation finale complète, Image de la semaine avec de belles récompenses et nouveau filtre Magie !",
+    "es": "✨ ¡Nuevas obras mágicas brillantes, timelapse mejorado con la animación final completa, Imagen de la semana con grandes premios y nuevo filtro Magia!",
+    "pt": "✨ Novas obras mágicas brilhantes, timelapse aprimorado com a animação final completa, Imagem da semana com grandes recompensas e novo filtro Magia!",
+    "de": "✨ Neue magische Leuchtbilder, verbesserter Zeitraffer mit voller Final-Animation, Bild der Woche mit tollen Belohnungen und neuer Magie-Filter!"
   }
 }
