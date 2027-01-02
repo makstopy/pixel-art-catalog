@@ -1,5 +1,24 @@
 [
   {
+    "id": "shop_red_panda",
+    "title": "Red Panda",
+    "category": "animals",
+    "difficulty": "hard",
+    "image": "/images/shop_red_panda.png",
+    "artworkUrl": "/artworks/shop_red_panda.json",
+    "width": 80,
+    "height": 89,
+    "colorsCount": 12,
+    "totalPixels": 3987,
+    "tags": [
+      "Red Panda",
+      "animals"
+    ],
+    "animated": true,
+    "animationType": "frames",
+    "createdAt": "2027-01-02T04:08:35.648Z"
+  },
+  {
     "id": "shop_alien_saucer",
     "title": "Alien Saucer",
     "category": "animals",
