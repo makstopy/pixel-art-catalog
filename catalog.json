@@ -232,24 +232,6 @@
     "createdAt": "2026-10-29T06:54:43.986Z"
   },
   {
-    "id": "shop_kpop_demon_hunters",
-    "title": "KPop Demon Hunters",
-    "category": "anime",
-    "difficulty": "medium",
-    "image": "/images/shop_kpop_demon_hunters.png",
-    "artworkUrl": "/artworks/shop_kpop_demon_hunters.json",
-    "width": 53,
-    "height": 50,
-    "colorsCount": 8,
-    "totalPixels": 2182,
-    "tags": [
-      "KPop Demon Hunters",
-      "halloween",
-      "anime"
-    ],
-    "createdAt": "2026-10-29T06:45:07.996Z"
-  },
-  {
     "id": "shop_totoro_2",
     "title": "Totoro #2",
     "category": "anime",
@@ -592,27 +574,6 @@
     "createdAt": "2026-12-06T05:17:03.695Z"
   },
   {
-    "id": "shop_ghost_ghibli",
-    "title": "Ghost Ghibli",
-    "category": "halloween",
-    "difficulty": "easy",
-    "image": "/images/ghost_ghibli.png",
-    "artworkUrl": "/artworks/shop_ghost_ghibli.json",
-    "width": 34,
-    "height": 43,
-    "colorsCount": 3,
-    "totalPixels": 935,
-    "tags": [
-      "Ghost",
-      "Ghibli",
-      "Spirited",
-      "Anime",
-      "Halloween",
-      "Cute"
-    ],
-    "createdAt": "2026-12-06T05:17:03.699Z"
-  },
-  {
     "id": "shop_stay_home",
     "title": "Stay Home",
     "category": "halloween",
@@ -631,26 +592,6 @@
       "Gothic"
     ],
     "createdAt": "2026-12-06T05:17:03.702Z"
-  },
-  {
-    "id": "shop_day_of_the_dead_mask",
-    "title": "Day of the Dead Mask",
-    "category": "halloween",
-    "difficulty": "easy",
-    "image": "/images/day_of_the_dead_mask.png",
-    "artworkUrl": "/artworks/shop_day_of_the_dead_mask.json",
-    "width": 41,
-    "height": 56,
-    "colorsCount": 6,
-    "totalPixels": 803,
-    "tags": [
-      "Calavera",
-      "Day of the Dead",
-      "Sugar Skull",
-      "Halloween",
-      "Fiesta"
-    ],
-    "createdAt": "2026-12-06T05:17:03.705Z"
   },
   {
     "id": "shop_cats",
@@ -733,26 +674,6 @@
       "Forest"
     ],
     "createdAt": "2026-12-06T05:17:03.724Z"
-  },
-  {
-    "id": "shop_pikachu",
-    "title": "Pikachu",
-    "category": "anime",
-    "difficulty": "medium",
-    "image": "/images/pikachu.png",
-    "artworkUrl": "/artworks/shop_pikachu.json",
-    "width": 39,
-    "height": 45,
-    "colorsCount": 10,
-    "totalPixels": 1002,
-    "tags": [
-      "Pikachu",
-      "Pokemon",
-      "Games",
-      "Anime",
-      "Cute"
-    ],
-    "createdAt": "2026-12-06T05:17:03.728Z"
   },
   {
     "id": "shop_calcifer",
@@ -1113,26 +1034,6 @@
       "Healthy"
     ],
     "createdAt": "2026-12-06T05:17:03.785Z"
-  },
-  {
-    "id": "shop_pochita",
-    "title": "Pochita (Chainsaw Man)",
-    "category": "anime",
-    "difficulty": "medium",
-    "image": "/images/pochita.png",
-    "artworkUrl": "/artworks/shop_pochita.json",
-    "width": 49,
-    "height": 53,
-    "colorsCount": 9,
-    "totalPixels": 1516,
-    "tags": [
-      "Pochita",
-      "Chainsaw Man",
-      "Anime",
-      "Manga",
-      "Denji"
-    ],
-    "createdAt": "2026-12-06T05:17:03.790Z"
   },
   {
     "id": "shop_kawaii_strawberry",
