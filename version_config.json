@@ -1,15 +1,15 @@
 {
-  "latestVersion": "1.0.14",
+  "latestVersion": "1.0.17",
   "minRequiredVersion": "1.0.0",
   "storeUrl": "https://play.google.com/store/apps/details?id=com.pixelit.coloring",
   "releaseNotes": {
-    "ru": "✨ Живые магические раскраски с движением и свечением, обновлённый таймлапс с полной финальной анимацией, Картина недели с крупными наградами и фильтр «Магия»!",
-    "en": "✨ Animated Magic artworks that move and glow, upgraded coloring timelapse with the full magic finale, Picture of the Week with big rewards, and a Magic gallery filter!",
-    "it": "✨ Disegni magici animati con movimento e luci, timelapse aggiornato con animazione finale completa, Immagine della settimana con ricchi premi e filtro Magia!",
-    "fr": "✨ Coloriages magiques animés avec mouvement et lumières, timelapse amélioré avec animation finale complète, Image de la semaine et filtre Magie !",
-    "es": "✨ ¡Obras mágicas animadas con movimiento y luces, timelapse mejorado con animación final completa, Imagen de la semana con grandes premios y filtro Magia!",
-    "pt": "✨ Obras mágicas animadas com movimento e luzes, timelapse aprimorado com animação final completa, Imagem da semana com grandes recompensas e filtro Magia!",
-    "de": "✨ Animierte magische Bilder mit Bewegung und Lichtern, verbesserter Zeitraffer mit voller Final-Animation, Bild der Woche mit tollen Belohnungen und Magie-Filter!",
-    "ko": "✨ 움직이고 빛나는 매직 픽셀 아트, 풀 애니메이션 타임랩스, 푸짐한 보상의 이주의 그림과 새로운 매직 필터가 추가되었습니다!"
+    "ru": "🫧 Новые тактильные стили раскрашивания: Пупырка, Мармелад, Поп-Ит и обновлённый Блок! Новые эффекты лопающихся пузырьков и ещё более приятное раскрашивание.",
+    "en": "🫧 New tactile coloring styles: Bubble Wrap, Jelly, Pop-It, and the updated Block! Plus juicy bubble-pop effects and an even smoother coloring feel.",
+    "it": "🫧 Nuovi stili tattili: Pluriball, Gelatina, Pop-It e il nuovo Blocco! Nuovi effetti bolle scoppiettanti per un'esperienza ancora più rilassante.",
+    "fr": "🫧 Nouveaux styles tactiles : Bulle, Gelée, Pop-It et le nouveau Bloc ! Avec de nouveaux effets de bulles pour un coloriage encore plus satisfaisant.",
+    "es": "🫧 ¡Nuevos estilos táctiles: Burbuja, Gominola, Pop-It y el renovado Bloque! Con nuevos efectos de burbujas para colorear con aún más placer.",
+    "pt": "🫧 Novos estilos táteis: Bolha, Geleia, Pop-It e o novo Bloco! Com novos efeitos de bolhas estourando para colorir com ainda mais prazer.",
+    "de": "🫧 Neue haptische Stile: Noppen, Gelee, Pop-It und der neue Block! Dazu frische Blasen-Effekte für ein noch entspannteres Ausmalen.",
+    "ko": "🫧 새로운 촉감 스타일 추가: 뾱뾱이, 젤리, 팝잇, 그리고 새로워진 블록! 톡톡 터지는 버블 효과와 함께 더욱 즐겁게 색칠해 보세요."
   }
 }
