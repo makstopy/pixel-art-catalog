@@ -1,5 +1,24 @@
 [
   {
+    "id": "shop_smiling_planet",
+    "title": "Smiling Planet",
+    "category": "animals",
+    "difficulty": "medium",
+    "image": "/images/shop_smiling_planet.png",
+    "artworkUrl": "/artworks/shop_smiling_planet.json",
+    "width": 66,
+    "height": 52,
+    "colorsCount": 13,
+    "totalPixels": 1301,
+    "tags": [
+      "Smiling Planet",
+      "animals"
+    ],
+    "animated": true,
+    "animationType": "frames",
+    "createdAt": "2027-01-02T04:08:43.953Z"
+  },
+  {
     "id": "shop_red_panda",
     "title": "Red Panda",
     "category": "animals",
