@@ -1,5 +1,24 @@
 [
   {
+    "id": "shop_alien_saucer",
+    "title": "Alien Saucer",
+    "category": "animals",
+    "difficulty": "hard",
+    "image": "/images/shop_alien_saucer.png",
+    "artworkUrl": "/artworks/shop_alien_saucer.json",
+    "width": 90,
+    "height": 84,
+    "colorsCount": 19,
+    "totalPixels": 3198,
+    "tags": [
+      "Alien Saucer",
+      "animals"
+    ],
+    "animated": true,
+    "animationType": "frames",
+    "createdAt": "2027-01-02T04:08:23.567Z"
+  },
+  {
     "id": "shop_lantern_toad",
     "title": "Lantern Toad",
     "category": "animals",
