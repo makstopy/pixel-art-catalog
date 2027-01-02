@@ -1,13 +1,14 @@
 {
-  "latestVersion": "1.0.6",
+  "latestVersion": "1.0.11",
   "minRequiredVersion": "1.0.0",
   "storeUrl": "https://play.google.com/store/apps/details?id=com.pixelit.coloring",
   "releaseNotes": {
-    "ru": "Новые раскраски и улучшения производительности!",
-    "en": "New pixel art colorings and performance improvements!",
-    "de": "Neue Pixel-Art-Vorlagen und Leistungsverbesserungen!",
-    "es": "¡Nuevos dibujos de pixel art y mejoras de rendimiento!",
-    "fr": "Nouveaux coloriages pixel art et améliorations des performances !",
-    "pt": "Novos desenhos de pixel art e melhorias de desempenho!"
+    "ru": "Добавлен итальянский язык и полные переводы на европейские языки, HD-таймлапс (1080p) для PLUS, локальные цены подписки и улучшения стабильности!",
+    "en": "Added full Italian localization and completed French, Spanish, Portuguese & German translations, HD Timelapse (1080p) for PLUS, localized subscription pricing, and stability improvements!",
+    "it": "Aggiunta la traduzione completa in italiano, Timelapse HD (1080p) per gli utenti PLUS, prezzi localizzati e miglioramenti di stabilità!",
+    "fr": "Traduction complète en français, Timelapse HD (1080p) pour PLUS, tarifs localisés et améliorations de stabilité !",
+    "es": "Traducción completa al español, Timelapse HD (1080p) para PLUS, precios en tu moneda local y mejoras de estabilidad.",
+    "pt": "Tradução completa em português, Timelapse HD (1080p) para PLUS, preços na sua moeda local e melhorias de estabilidade!",
+    "de": "Vollständige deutsche Übersetzung, HD-Zeitraffer (1080p) für PLUS, lokale Abo-Preise und Stabilitätsverbesserungen!"
   }
 }

@@ -1,5 +1,90 @@
 [
   {
+    "id": "shop_pink_goat",
+    "title": "Pink Goat",
+    "category": "animals",
+    "difficulty": "hard",
+    "image": "/images/shop_pink_goat.png",
+    "artworkUrl": "/artworks/shop_pink_goat.json",
+    "width": 62,
+    "height": 67,
+    "colorsCount": 7,
+    "totalPixels": 2531,
+    "tags": [
+      "Pink Goat",
+      "animals"
+    ],
+    "createdAt": "2026-12-31T20:51:27.136Z"
+  },
+  {
+    "id": "shop_pastel_saturn",
+    "title": "Pastel Saturn",
+    "category": "space",
+    "difficulty": "medium",
+    "image": "/images/shop_pastel_saturn.png",
+    "artworkUrl": "/artworks/shop_pastel_saturn.json",
+    "width": 66,
+    "height": 47,
+    "colorsCount": 9,
+    "totalPixels": 1602,
+    "tags": [
+      "Pastel Saturn",
+      "space"
+    ],
+    "createdAt": "2026-12-31T01:10:06.340Z"
+  },
+  {
+    "id": "shop_kawaii_watermelon",
+    "title": "Kawaii Watermelon",
+    "category": "food",
+    "difficulty": "medium",
+    "image": "/images/shop_kawaii_watermelon.png",
+    "artworkUrl": "/artworks/shop_kawaii_watermelon.json",
+    "width": 43,
+    "height": 42,
+    "colorsCount": 9,
+    "totalPixels": 1090,
+    "tags": [
+      "Kawaii Watermelon",
+      "food"
+    ],
+    "createdAt": "2026-12-31T00:56:10.413Z"
+  },
+  {
+    "id": "shop_kawaii_peach",
+    "title": "Kawaii Peach",
+    "category": "food",
+    "difficulty": "medium",
+    "image": "/images/shop_kawaii_peach.png",
+    "artworkUrl": "/artworks/shop_kawaii_peach.json",
+    "width": 35,
+    "height": 42,
+    "colorsCount": 9,
+    "totalPixels": 1061,
+    "tags": [
+      "Kawaii Peach",
+      "food"
+    ],
+    "createdAt": "2026-12-31T00:46:42.085Z"
+  },
+  {
+    "id": "shop_kawaii_lemon",
+    "title": "Kawaii Lemon",
+    "category": "food",
+    "difficulty": "medium",
+    "image": "/images/shop_kawaii_lemon.png",
+    "artworkUrl": "/artworks/shop_kawaii_lemon.json",
+    "width": 50,
+    "height": 55,
+    "colorsCount": 9,
+    "totalPixels": 1308,
+    "tags": [
+      "Kawaii Lemon",
+      "food"
+    ],
+    "createdAt": "2026-12-30T23:14:49.888Z"
+  },
+  {
     "id": "shop_owl",
     "title": "Owl",
     "category": "animals",
@@ -59,7 +144,7 @@
     "artworkUrl": "/artworks/shop_gary_the_snail.json",
     "width": 37,
     "height": 27,
-    "colorsCount": 9,
+    "colorsCount": 8,
     "totalPixels": 741,
     "tags": [
       "Gary the Snail",
@@ -293,7 +378,7 @@
     "artworkUrl": "/artworks/shop_ghost.json",
     "width": 49,
     "height": 47,
-    "colorsCount": 5,
+    "colorsCount": 4,
     "totalPixels": 998,
     "tags": [
       "Ghost",
@@ -375,7 +460,7 @@
     "artworkUrl": "/artworks/shop_magic_frog.json",
     "width": 26,
     "height": 29,
-    "colorsCount": 11,
+    "colorsCount": 10,
     "totalPixels": 432,
     "tags": [
       "Frog",
@@ -580,7 +665,7 @@
     "artworkUrl": "/artworks/shop_pikachu.json",
     "width": 39,
     "height": 45,
-    "colorsCount": 11,
+    "colorsCount": 10,
     "totalPixels": 1002,
     "tags": [
       "Pikachu",
@@ -600,7 +685,7 @@
     "artworkUrl": "/artworks/shop_calcifer.json",
     "width": 39,
     "height": 40,
-    "colorsCount": 9,
+    "colorsCount": 8,
     "totalPixels": 977,
     "tags": [
       "Calcifer",
@@ -659,7 +744,7 @@
     "artworkUrl": "/artworks/shop_lily.json",
     "width": 40,
     "height": 39,
-    "colorsCount": 19,
+    "colorsCount": 16,
     "totalPixels": 889,
     "tags": [
       "Lily",
@@ -880,7 +965,7 @@
     "artworkUrl": "/artworks/shop_doge_meme.json",
     "width": 34,
     "height": 37,
-    "colorsCount": 7,
+    "colorsCount": 6,
     "totalPixels": 984,
     "tags": [
       "Doge",
@@ -940,7 +1025,7 @@
     "artworkUrl": "/artworks/shop_cute_avocado.json",
     "width": 30,
     "height": 37,
-    "colorsCount": 10,
+    "colorsCount": 8,
     "totalPixels": 851,
     "tags": [
       "Avocado",
