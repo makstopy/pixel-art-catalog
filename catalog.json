@@ -1,5 +1,24 @@
 [
   {
+    "id": "shop_lantern_toad",
+    "title": "Lantern Toad",
+    "category": "animals",
+    "difficulty": "hard",
+    "image": "/images/shop_lantern_toad.png",
+    "artworkUrl": "/artworks/shop_lantern_toad.json",
+    "width": 96,
+    "height": 70,
+    "colorsCount": 15,
+    "totalPixels": 4009,
+    "tags": [
+      "Lantern Toad",
+      "animals"
+    ],
+    "animated": true,
+    "animationType": "lights",
+    "createdAt": "2027-01-02T02:32:06.573Z"
+  },
+  {
     "id": "shop_pink_goat",
     "title": "Pink Goat",
     "category": "animals",
