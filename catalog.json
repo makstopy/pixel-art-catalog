@@ -1,5 +1,305 @@
 [
   {
+    "id": "shop_box_cat",
+    "title": "Cat in a Box",
+    "category": "animals",
+    "difficulty": "hard",
+    "image": "/images/shop_box_cat.png",
+    "artworkUrl": "/artworks/shop_box_cat.json",
+    "width": 71,
+    "height": 68,
+    "colorsCount": 11,
+    "totalPixels": 2410,
+    "tags": [
+      "Cat",
+      "Box",
+      "Kawaii"
+    ],
+    "animated": true,
+    "animationType": "frames",
+    "createdAt": "2027-01-02T02:00:00.000Z"
+  },
+  {
+    "id": "shop_wizard_cat",
+    "title": "Wizard Cat",
+    "category": "animals",
+    "difficulty": "medium",
+    "image": "/images/shop_wizard_cat.png",
+    "artworkUrl": "/artworks/shop_wizard_cat.json",
+    "width": 48,
+    "height": 63,
+    "colorsCount": 12,
+    "totalPixels": 1269,
+    "tags": [
+      "Cat",
+      "Magic",
+      "Hat"
+    ],
+    "animated": true,
+    "animationType": "frames",
+    "createdAt": "2027-01-02T02:01:00.000Z"
+  },
+  {
+    "id": "shop_space_cat",
+    "title": "Space Cat",
+    "category": "space",
+    "difficulty": "medium",
+    "image": "/images/shop_space_cat.png",
+    "artworkUrl": "/artworks/shop_space_cat.json",
+    "width": 69,
+    "height": 69,
+    "colorsCount": 12,
+    "totalPixels": 1898,
+    "tags": [
+      "Cat",
+      "Astronaut",
+      "Space"
+    ],
+    "animated": true,
+    "animationType": "frames",
+    "createdAt": "2027-01-02T02:02:00.000Z"
+  },
+  {
+    "id": "shop_moon_cat",
+    "title": "Cat on the Moon",
+    "category": "animals",
+    "difficulty": "hard",
+    "image": "/images/shop_moon_cat.png",
+    "artworkUrl": "/artworks/shop_moon_cat.json",
+    "width": 84,
+    "height": 87,
+    "colorsCount": 8,
+    "totalPixels": 3111,
+    "tags": [
+      "Cat",
+      "Moon",
+      "Night"
+    ],
+    "animated": true,
+    "animationType": "frames",
+    "createdAt": "2027-01-02T02:03:00.000Z"
+  },
+  {
+    "id": "shop_galaxy_potion",
+    "title": "Galaxy Potion",
+    "category": "space",
+    "difficulty": "medium",
+    "image": "/images/shop_galaxy_potion.png",
+    "artworkUrl": "/artworks/shop_galaxy_potion.json",
+    "width": 48,
+    "height": 67,
+    "colorsCount": 15,
+    "totalPixels": 1622,
+    "tags": [
+      "Galaxy",
+      "Potion",
+      "Magic"
+    ],
+    "animated": true,
+    "animationType": "frames",
+    "createdAt": "2027-01-02T02:04:00.000Z"
+  },
+  {
+    "id": "shop_rainbow_star",
+    "title": "Rainbow Star",
+    "category": "space",
+    "difficulty": "medium",
+    "image": "/images/shop_rainbow_star.png",
+    "artworkUrl": "/artworks/shop_rainbow_star.json",
+    "width": 76,
+    "height": 60,
+    "colorsCount": 10,
+    "totalPixels": 1407,
+    "tags": [
+      "Star",
+      "Rainbow",
+      "Kawaii"
+    ],
+    "animated": true,
+    "animationType": "frames",
+    "createdAt": "2027-01-02T02:05:00.000Z"
+  },
+  {
+    "id": "shop_smiling_planet",
+    "title": "Smiling Planet",
+    "category": "space",
+    "difficulty": "medium",
+    "image": "/images/shop_smiling_planet.png",
+    "artworkUrl": "/artworks/shop_smiling_planet.json",
+    "width": 66,
+    "height": 52,
+    "colorsCount": 13,
+    "totalPixels": 1301,
+    "tags": [
+      "Planet",
+      "Ring",
+      "Kawaii"
+    ],
+    "animated": true,
+    "animationType": "frames",
+    "createdAt": "2027-01-02T02:06:00.000Z"
+  },
+  {
+    "id": "shop_alien_saucer",
+    "title": "Alien Saucer",
+    "category": "space",
+    "difficulty": "hard",
+    "image": "/images/shop_alien_saucer.png",
+    "artworkUrl": "/artworks/shop_alien_saucer.json",
+    "width": 90,
+    "height": 84,
+    "colorsCount": 19,
+    "totalPixels": 3198,
+    "tags": [
+      "Alien",
+      "UFO",
+      "Space"
+    ],
+    "animated": true,
+    "animationType": "frames",
+    "createdAt": "2027-01-02T02:07:00.000Z"
+  },
+  {
+    "id": "shop_happy_rocket",
+    "title": "Happy Rocket",
+    "category": "space",
+    "difficulty": "hard",
+    "image": "/images/shop_happy_rocket.png",
+    "artworkUrl": "/artworks/shop_happy_rocket.json",
+    "width": 70,
+    "height": 109,
+    "colorsCount": 15,
+    "totalPixels": 2908,
+    "tags": [
+      "Rocket",
+      "Space",
+      "Kawaii"
+    ],
+    "animated": true,
+    "animationType": "frames",
+    "createdAt": "2027-01-02T02:08:00.000Z"
+  },
+  {
+    "id": "shop_sakura_branch",
+    "title": "Cherry Blossom",
+    "category": "plants",
+    "difficulty": "medium",
+    "image": "/images/shop_sakura_branch.png",
+    "artworkUrl": "/artworks/shop_sakura_branch.json",
+    "width": 84,
+    "height": 73,
+    "colorsCount": 12,
+    "totalPixels": 1534,
+    "tags": [
+      "Sakura",
+      "Flowers",
+      "Spring"
+    ],
+    "animated": true,
+    "animationType": "frames",
+    "createdAt": "2027-01-02T02:09:00.000Z"
+  },
+  {
+    "id": "shop_water_lily",
+    "title": "Water Lily",
+    "category": "plants",
+    "difficulty": "medium",
+    "image": "/images/shop_water_lily.png",
+    "artworkUrl": "/artworks/shop_water_lily.json",
+    "width": 66,
+    "height": 52,
+    "colorsCount": 12,
+    "totalPixels": 1529,
+    "tags": [
+      "Lily",
+      "Flowers",
+      "Pond"
+    ],
+    "animated": true,
+    "animationType": "frames",
+    "createdAt": "2027-01-02T02:10:00.000Z"
+  },
+  {
+    "id": "shop_lavender_bouquet",
+    "title": "Lavender Bouquet",
+    "category": "plants",
+    "difficulty": "medium",
+    "image": "/images/shop_lavender_bouquet.png",
+    "artworkUrl": "/artworks/shop_lavender_bouquet.json",
+    "width": 56,
+    "height": 84,
+    "colorsCount": 12,
+    "totalPixels": 1593,
+    "tags": [
+      "Lavender",
+      "Flowers",
+      "Bee"
+    ],
+    "animated": true,
+    "animationType": "frames",
+    "createdAt": "2027-01-02T02:11:00.000Z"
+  },
+  {
+    "id": "shop_sleeping_fox",
+    "title": "Sleeping Fox",
+    "category": "animals",
+    "difficulty": "hard",
+    "image": "/images/shop_sleeping_fox.png",
+    "artworkUrl": "/artworks/shop_sleeping_fox.json",
+    "width": 92,
+    "height": 79,
+    "colorsCount": 9,
+    "totalPixels": 3872,
+    "tags": [
+      "Fox",
+      "Sleep",
+      "Cute"
+    ],
+    "animated": true,
+    "animationType": "frames",
+    "createdAt": "2027-01-02T02:12:00.000Z"
+  },
+  {
+    "id": "shop_red_panda",
+    "title": "Red Panda",
+    "category": "animals",
+    "difficulty": "hard",
+    "image": "/images/shop_red_panda.png",
+    "artworkUrl": "/artworks/shop_red_panda.json",
+    "width": 80,
+    "height": 89,
+    "colorsCount": 12,
+    "totalPixels": 3987,
+    "tags": [
+      "Panda",
+      "Bamboo",
+      "Cute"
+    ],
+    "animated": true,
+    "animationType": "frames",
+    "createdAt": "2027-01-02T02:13:00.000Z"
+  },
+  {
+    "id": "shop_neon_cat",
+    "title": "Neon Cat",
+    "category": "animals",
+    "difficulty": "hard",
+    "image": "/images/shop_neon_cat.png",
+    "artworkUrl": "/artworks/shop_neon_cat.json",
+    "width": 92,
+    "height": 86,
+    "colorsCount": 9,
+    "totalPixels": 2890,
+    "tags": [
+      "Cat",
+      "Neon",
+      "Stretch"
+    ],
+    "animated": true,
+    "animationType": "frames",
+    "createdAt": "2027-01-02T02:14:00.000Z"
+  },
+  {
     "id": "shop_pink_goat",
     "title": "Pink Goat",
     "category": "animals",
