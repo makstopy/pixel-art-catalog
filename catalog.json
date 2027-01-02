@@ -25,15 +25,17 @@
     "difficulty": "hard",
     "image": "/images/shop_pink_goat.png",
     "artworkUrl": "/artworks/shop_pink_goat.json",
-    "width": 62,
-    "height": 67,
-    "colorsCount": 7,
-    "totalPixels": 2531,
+    "width": 78,
+    "height": 88,
+    "colorsCount": 8,
+    "totalPixels": 3355,
     "tags": [
       "Pink Goat",
       "animals"
     ],
-    "createdAt": "2026-12-31T20:51:27.136Z"
+    "createdAt": "2027-01-02T04:07:41.356Z",
+    "animated": true,
+    "animationType": "frames"
   },
   {
     "id": "shop_pastel_saturn",
