@@ -8,7 +8,8 @@
       "es": "Año Nuevo y Navidad",
       "de": "Neujahr & Weihnachten",
       "fr": "Nouvel An & Noël",
-      "pt": "Ano Novo e Natal"
+      "pt": "Ano Novo e Natal",
+      "ko": "크리스마스 & 새해"
     }
   },
   {
@@ -17,7 +18,8 @@
     "labels": {
       "ru": "Мемы",
       "en": "Memes",
-      "es": "Memes"
+      "es": "Memes",
+      "ko": "밈"
     }
   },
   {
@@ -26,7 +28,8 @@
     "labels": {
       "ru": "Еда и Сладости",
       "en": "Food & Sweets",
-      "es": "Comida y Dulces"
+      "es": "Comida y Dulces",
+      "ko": "음식 & 디저트"
     }
   },
   {
@@ -35,7 +38,8 @@
     "labels": {
       "ru": "Животные",
       "en": "Animals",
-      "es": "Animales"
+      "es": "Animales",
+      "ko": "동물"
     }
   },
   {
@@ -44,7 +48,8 @@
     "labels": {
       "ru": "Цветы и Растения",
       "en": "Plants & Flowers",
-      "es": "Plantas y Flores"
+      "es": "Plantas y Flores",
+      "ko": "꽃 & 식물"
     }
   },
   {
@@ -53,7 +58,8 @@
     "labels": {
       "ru": "Аниме и Игры",
       "en": "Anime & Games",
-      "es": "Anime y Videojuegos"
+      "es": "Anime y Videojuegos",
+      "ko": "애니 & 게임"
     }
   },
   {
@@ -62,7 +68,8 @@
     "labels": {
       "ru": "Хэллоуин",
       "en": "Halloween",
-      "es": "Halloween"
+      "es": "Halloween",
+      "ko": "할로윈"
     }
   },
   {
@@ -74,7 +81,8 @@
       "de": "Weltraum",
       "es": "Espacio",
       "fr": "Espace",
-      "pt": "Espaço"
+      "pt": "Espaço",
+      "ko": "우주"
     }
   }
 ]
